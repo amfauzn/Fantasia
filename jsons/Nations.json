@@ -759,7 +759,8 @@
 					"Earn [25]% of killed [Military] unit's [Cost] as [Gold]",
 					"Resting point for Influence with City-States is increased by [10]", 
 					"[+50]% City-State Influence degradation <before discovering [Acoustics]>",
-					"Will not be chosen for new games"], 
+					//"Will not be chosen for new games"
+					], 
 		"cities": ["Morgraig","Kaer Morhen","Stygga Citadel","Haern Caduch","Gorthur Gvaed","Kaer Seren","Bialsuf Alsarea","Behelt Nar","Dyn Marv"],
 		"spyNames": ["Alzur","Idarran","Arnaghad","Erland","Letto","Serrit","Auckes","Ivar","Vesemir","Treyse"],
 		"civilopediaText": [
